@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> my favourite animal</title>
+    </head>
+    <style>
+    /*background and font */
+
+    <body 
+    background - color : #e0f7fa;/*light blue*/
+    font-family:Arial, sans-sherif;text-align:centre;
+    padding:20px;>
+
+/*heading style*/
+        <h1 color:#00796b; /*dark green*/
+        font-size:36px;>characteristics of my favourite animal</h1>
+
+/*image style*/
+        <img margin:10px 0;
+        box-shadow:3px 3px 3px rgba(171, 199, 12, 0.2)
+        src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Bottlenose_Dolphin_in_the_Eden_Programme_1.jpg" 
+       alt="Picture of a dolphin"width="300">
+
+       <p font-size:18px
+       color:#004d40
+       margin-bottom:20px>i like dolphins because they are smart , playful, and friendly to humans.</p>
+
+/*list style*/
+        <ul>
+            <li color:#00695c;
+            margin-bottom:20px>she is nice</li>
+            <she is kind</ul>
+        </ul>
+
+    </body>
+</html>
+
